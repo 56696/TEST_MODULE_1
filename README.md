@@ -1,1 +1,1 @@
-STM32Cube + VSCode 环境下的 FreeRTOS 移植配置教程：[STM32CUBE VSCODE FreeRTOS移植配置](https://blog.csdn.net/m0_65642869/article/details/156687719?fromshare=blogdetail&sharetype=blogdetail&sharerId=156687719&sharerefer=PC&sharesource=m0_65642869&sharefrom=from_link "STM32Cube+VSCode+FreeRTOS移植配置")
+STM32CUBE VSCODE FreeRTOS移植配置：https://blog.csdn.net/m0_65642869/article/details/156687719?fromshare=blogdetail&sharetype=blogdetail&sharerId=156687719&sharerefer=PC&sharesource=m0_65642869&sharefrom=from_link
